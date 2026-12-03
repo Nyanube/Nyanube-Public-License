@@ -1,33 +1,31 @@
-# **NYANUBE PUBLIC LICENSE**
-----------------------
+# Nyanube Software License
 
-*Copyright (c) 2026 Isabella
-Viewing & Distributing copies of this text is allowed, but **Adaptation** or **Modification** is not allowed.*
+_Copyright (c) 2026 [ORIGINAL CREATOR / ORGANIZATION]_
 
-#### 1. Copyright Grant
-Permission is granted, at no cost, to any person who obtains a copy of this Software and its associated documentation files (the "Software"), to use, copy, modify, merge, publish, distribute or sell copies of the Software and to allow others who receive the Software to do the same, long as the conditions in this License are followed.
+**1. DEFINITIONS.**
+"Licensor" means [ORIGINAL CREATOR / ORGANIZATION] and any subsequent contributor who submits modifications for inclusion in the Work.
+"Work" means the copyrighted software, source code, and accompanying documentation made available under this License.
+"You" (or "Your") means an individual or Legal Entity exercising permissions granted by this License.
+"Database" means any structured collection of data, schemas, or contents protected by copyright or sui generis database rights included in the Work.
 
-#### 2. Copyleft
-All Modifications that you create or contribute must stay governed by the terms of this License. You may distribute files that contain Modifications under the terms of this License and you must attach a copy of this License to every distribution of such files. You may combine the Software with files that have different licenses to make a Larger Work, provided that the files of the Software keep their license under this License and that recipients know how to get the source code.
+**2. GRANT OF RIGHTS.**
+Subject to the terms and conditions of this License, [ORIGINAL CREATOR / ORGANIZATION] hereby grants You a worldwide, royalty-free, non-exclusive, perpetual (for the duration of the applicable copyright) license to use, execute, and privately run; reproduce, adapt, translate, and prepare Derivative Works of; publicly display, publicly perform, distribute, and sublicense; extract, re-utilize, and transform Database contents from the Work in source or object form, for both commercial and non-commercial purposes.
 
-#### 3. Source Code Availabilitu
-Whenever you distribute or convey the Software or any *Derivative Work* in object code or executable binary form, you must provide the corresponding machine-readable source code or a written offer that is valid for at least three (3) years to supply such *corresponding source code* under the terms of this *License* at no cost beyond the reasonable expense of *physical distribution* or via a publicly accessible *network server*.
+**3. RECIPROCITY & COPYLEFT CONDITIONS.**
+Any modifications You make to existing files covered by this License must be distributed under the terms of this exact License, with complete corresponding source code made available to recipients. You may combine covered files with other files governed by different licenses to form a Larger Work, provided the covered files remain accessible under this License.
 
-#### 4. Remote Network Interaction
-Notwithstanding any provision of this License, if you modify the Software, your modified version must clearly offer all users who interact with it remotely through a **computer network** (if your version supports such *interaction*) a chance to obtain the *Corresponding Source* of your modified version by giving access to the *Corresponding Source* from a *network server* at no cost, using a standard or customary method for copying software.
+**4. ATTRIBUTION & DISTRIBUTION CONDITIONS.**
+You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, provided that You meet the following conditions:
+(a) You must retain, in the source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work.
+(c) If You distribute the Work in object or binary form, You must accompany it with the complete corresponding machine-readable source code or a written offer valid for at least three (3) years to provide such source code.
 
-#### 5. Attribution & Notice Requirements
-Redistribution and use in source and binary forms, with or without modification, are allowed if the following conditions are met:
+**5. TRADEMARKS & NON-ENDORSEMENT.**
+This License does not grant permission to use the trade names, trademarks, service marks, or product names of [ORIGINAL CREATOR / ORGANIZATION], except as required for reasonable and customary use in describing the origin of the Work. Neither the name of [ORIGINAL CREATOR / ORGANIZATION] nor the names of its contributors may be used to endorse or promote products derived from this Work without specific prior written permission.
 
-(a) you must keep, in the source form of any Software or *Derivative Works* that you distribute, all copyright, **patent**, **trademark** and **attribution notices** from the source form of the Software, including the *copyright notice* and this permission notice in all copies or substantial portions of the Software.
+**6. DISCLAIMERS & LIMITATION OF LIABILITY.**
+UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING, [ORIGINAL CREATOR / ORGANIZATION] PROVIDES THE WORK ON AN "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
 
-(b) if the Software contains a "**NOTICE**" text file as part of its distribution, then any *Derivative Works* that you distribute must contain a copy of the **attribution notices** inside that **NOTICE** file in at least one of the following places: inside a **NOTICE** text file distributed as part of the *Derivative Works*; inside the source form or *documentation*; or inside a display generated by the *Derivative Works*.
+**IN NO EVENT AND UNDER NO LEGAL THEORY, WHETHER IN TORT (INCLUDING NEGLIGENCE), CONTRACT, OR OTHERWISE, SHALL [ORIGINAL CREATOR / ORGANIZATION] OR ANY CONTRIBUTOR BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES OF ANY CHARACTER ARISING AS A RESULT OF THIS LICENSE OR OUT OF THE USE OR INABILITY TO USE THE WORK.**
 
-#### 6. Trademark
-This License does not give permission to use the **trade names**, **trademarks**, **service marks** or **product names** of the *Licensor* or *Contributors*, except as needed for customary use when describing the origin of the Software and when reproducing the content of the **NOTICE** file.
-
-#### 7. Disclaimer of Warranty
-**THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.**
-
-####8. Limitation of Liability
-**IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.**
+**7. GOVERNING LAW & SEVERABILITY.
+This License shall be governed by and construed in accordance with the laws of City of Darwin, Australia, excluding its conflict-of-law principles. If any provision of this License is held to be invalid or unenforceable, the remaining provisions shall remain in full force and effect.**
